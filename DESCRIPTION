@@ -1,0 +1,28 @@
+Package: ggsegAal3
+Title: aal3 datasets for the ggseg-plotting tool
+Version: 0.0.1
+Authors@R: c(person("Herve", 
+                    "Lemaitre", 
+                    email = "herve.lemaitre@u-bordeaux.fr", 
+                    role = c("aut", "cre"),
+                    comment = c(ORCID = "0000-0002-5952-076X")))
+Description: This is a support package for the ggseg, and ggseg3d packages.
+    It contains the aal3 atlases to plot using functions from those two packages.
+License: GPL-3
+Encoding: UTF-8
+RoxygenNote: 7.3.3
+Depends: 
+    R (>= 3.5.0),
+    ggseg,
+    ggseg3d
+LazyData: true
+LazyDataCompression: xz
+Suggests:
+    ggplot2,
+    tidyr,
+    knitr,
+    rmarkdown,
+    covr,
+    testthat (>= 2.1.0),
+    devtools
+VignetteBuilder: knitr
