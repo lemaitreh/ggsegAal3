@@ -5,6 +5,7 @@
 
 <!-- badges: start -->
 
+[![DOI](https://zenodo.org/badge/1143180168.svg)](https://zenodo.org/badge/latestdoi/1143180168)
 <!-- badges: end -->
 
 This package contains dataset for plotting the
