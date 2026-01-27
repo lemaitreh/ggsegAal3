@@ -103,7 +103,6 @@ ggseg3d(atlas = aal3_cor3d) %>%
 # basal ganglia
 library(dplyr)
 ggseg3d(atlas = aal3_bg3d) %>% 
-  add_glassbrain() %>% 
   pan_camera("right lateral")
 ```
 
@@ -113,7 +112,6 @@ ggseg3d(atlas = aal3_bg3d) %>%
 # cerebellum
 library(dplyr)
 ggseg3d(atlas = aal3_cer3d) %>% 
-  add_glassbrain() %>% 
   pan_camera("right lateral")
 ```
 

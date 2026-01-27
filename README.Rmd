@@ -111,14 +111,12 @@ knitr::include_graphics("man/figures/README-cor-3d-plot.png")
 # basal ganglia
 library(dplyr)
 ggseg3d(atlas = aal3_bg3d) %>% 
-  add_glassbrain() %>% 
   pan_camera("right lateral")
 ```
 
 ```{r "orca2", include=FALSE}
 library(dplyr)
 p <- ggseg3d(atlas = aal3_bg3d) %>%
-  add_glassbrain(hemisphere = "left")%>%
   pan_camera("right lateral") %>%
   plotly::add_annotations( text="Screen capture",
                   legendtitle=TRUE, showarrow=FALSE,
@@ -138,14 +136,12 @@ knitr::include_graphics("man/figures/README-bg-3d-plot.png")
 # cerebellum
 library(dplyr)
 ggseg3d(atlas = aal3_cer3d) %>% 
-  add_glassbrain() %>% 
   pan_camera("right lateral")
 ```
 
 ```{r "orca3", include=FALSE}
 library(dplyr)
 p <- ggseg3d(atlas = aal3_cer3d) %>%
-  add_glassbrain(hemisphere = "left")%>%
   pan_camera("right lateral") %>%
   plotly::add_annotations( text="Screen capture",
                   legendtitle=TRUE, showarrow=FALSE,
