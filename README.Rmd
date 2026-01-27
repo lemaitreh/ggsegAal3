@@ -35,23 +35,11 @@ To learn how to use these atlases, please look at the documentation for [ggseg](
 
 ## Installation
 
-We recommend installing the ggseg-atlases through the ggseg [r-universe](https://ggseg.r-universe.dev/ui#builds):
-
-```{r eval = FALSE}
-# Enable this universe
-options(repos = c(
-    ggseg = 'https://ggseg.r-universe.dev',
-    CRAN = 'https://cloud.r-project.org'))
-
-# Install some packages
-install.packages('ggsegAal3')
-```
-
 You can install the released version of ggsegAal3 from [GitHub](https://github.com/) with:
 
 ``` r
 # install.packages("remotes")
-remotes::install_github("ggseg/ggsegAal3")
+remotes::install_github("lemaitreh/ggsegAal3")
 ```
 
 ```{r, fig.height=7}

@@ -32,25 +32,12 @@ To learn how to use these atlases, please look at the documentation for
 
 ## Installation
 
-We recommend installing the ggseg-atlases through the ggseg
-[r-universe](https://ggseg.r-universe.dev/ui#builds):
-
-``` r
-# Enable this universe
-options(repos = c(
-    ggseg = 'https://ggseg.r-universe.dev',
-    CRAN = 'https://cloud.r-project.org'))
-
-# Install some packages
-install.packages('ggsegAal3')
-```
-
 You can install the released version of ggsegAal3 from
 [GitHub](https://github.com/) with:
 
 ``` r
 # install.packages("remotes")
-remotes::install_github("ggseg/ggsegAal3")
+remotes::install_github("lemaitreh/ggsegAal3")
 ```
 
 ``` r
@@ -66,7 +53,7 @@ plot(aal3_cor2d) +
   guides(fill = guide_legend(ncol = 6))
 ```
 
-<img src="man/figures/README-unnamed-chunk-3-1.png" alt="" width="100%" />
+<img src="man/figures/README-unnamed-chunk-2-1.png" alt="" width="100%" />
 
 ``` r
 
@@ -77,7 +64,7 @@ plot(aal3_bg2d) +
   guides(fill = guide_legend(ncol = 6))
 ```
 
-<img src="man/figures/README-unnamed-chunk-3-2.png" alt="" width="100%" />
+<img src="man/figures/README-unnamed-chunk-2-2.png" alt="" width="100%" />
 
 ``` r
 
@@ -88,7 +75,7 @@ plot(aal3_cer2d) +
   guides(fill = guide_legend(ncol = 6))
 ```
 
-<img src="man/figures/README-unnamed-chunk-3-3.png" alt="" width="100%" />
+<img src="man/figures/README-unnamed-chunk-2-3.png" alt="" width="100%" />
 
 ``` r
 # cortex
