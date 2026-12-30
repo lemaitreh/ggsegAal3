@@ -8,6 +8,24 @@
 [![DOI](https://zenodo.org/badge/1143180168.svg)](https://zenodo.org/badge/latestdoi/1143180168)
 <!-- badges: end -->
 
+> [!WARNING]
+> **This package is deprecated.** Its atlases are now part of
+> [**ggsegAAL**](https://github.com/lemaitreh/ggsegAal), which ships AAL1, AAL2
+> and AAL3 together in one package, built for the current ggseg release.
+>
+> AAL3 is already available there as `aal3_cortical()`, `aal3_subcortical()`
+> and `aal3_cerebellum()`, so nothing is lost by moving:
+>
+> ``` r
+> # install.packages("remotes")
+> remotes::install_github("lemaitreh/ggsegAal")
+> ```
+>
+> `ggsegAal3` is no longer maintained and does not work with the current
+> `ggseg` and `ggseg3d`, whose atlas format has changed since this package was
+> built. Please use `ggsegAAL` instead. This repository is kept for reference
+> and is expected to be archived.
+
 This package contains dataset for plotting the
 [aal3](https://www.gin.cnrs.fr/fr/outils/aal/) atlas ggseg and ggseg3d:
 
